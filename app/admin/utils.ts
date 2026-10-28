@@ -519,6 +519,7 @@ export async function getChartConfigsByPage(pageId: string): Promise<ChartConfig
     'wrapped-btc-dex-activity',
     'wrapped-btc-summary',
     'wrapped-btc-transfers',
+    'zzinj-zzsub',
   ];
   if (dbBackedPages.includes(pageId)) {
     try {
@@ -1592,6 +1593,7 @@ export const getTableConfigsByPage = async (pageId: string): Promise<TableConfig
     'wrapped-btc-dex-activity',
     'wrapped-btc-summary',
     'wrapped-btc-transfers',
+    'zzinj-zzsub',
   ];
     if (dbBackedPages.includes(pageId)) {
       try {

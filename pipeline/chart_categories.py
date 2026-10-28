@@ -56,6 +56,9 @@ CHART_CATEGORIES = {
     'phoenix': [
         'summary',
     ],
+    'zzinj': [
+        'zzsub',
+    ],
 }
 
 # Maps SQL repo category name → app folder name
